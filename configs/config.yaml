@@ -1,0 +1,15 @@
+﻿# Configuration des modeles VLM
+
+models:
+  smolvlm:
+    model_id: "HuggingFaceTB/SmolVLM-500M-Instruct"
+
+  qwen:
+    model_id: "Qwen/Qwen2.5-VL-3B-Instruct"
+
+generation:
+  max_new_tokens: 80
+  do_sample: false
+
+evaluation:
+  sample_size: 100

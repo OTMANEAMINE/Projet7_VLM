@@ -1,0 +1,22 @@
+
+# Deep Learning - PyTorch avec CUDA 13.0
+torch==2.11.0+cu130
+torchvision==0.26.0+cu130
+
+# Hugging Face et quantification
+accelerate==1.16.0
+transformers==5.24.0
+bitsandbytes==0.50.2
+
+# Traitement des images et des données
+Pillow==13.0.0
+numpy==2.5.5
+pandas==3.1.1
+
+# Évaluation des légendes
+nltk==3.10.4
+rouge-score==0.1.2
+
+# Application et visualisation
+streamlit==1.67.0
+matplotlib==3.11.2

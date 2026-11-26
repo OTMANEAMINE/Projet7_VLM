@@ -1,0 +1,34 @@
+
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Fichiers temporaires
+*.log
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# Dataset volumineux
+data/images/*
+!data/images/.gitkeep
+
+# Modèles téléchargés et poids
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+models/
+.cache/
+huggingface_cache/
+
+# Configuration locale et secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Fichiers système
+.vscode/
